@@ -1,0 +1,1 @@
+Trying to do the Azure AI day on the fly IN TERRAFORM (Aug 2025)
